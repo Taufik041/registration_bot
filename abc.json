@@ -1,0 +1,85 @@
+{
+    "submit": "revenue",
+    "type": "income_certificate",
+    "meta_data": {
+        "footer": "SCREEN_THREE",
+        "salutation": "Shri",
+        "applicant_name": "Hshshs",
+        "gender": "Male",
+        "marital_status": "Unmarried",
+        "age": "21",
+        "aadhar_number": "451278326598",
+        "mobile": "6464644578",
+        "email": "Gshshs@hshs.con",
+        "father_name": "Yshshdjdj",
+        "mother_name": "Gsvsbss",
+        "photo_picker": [
+            {
+                "file_name": "d75100ee-5f7e-4f28-8b27-94fabed417bf.jpg",
+                "media_id": "0a63c5d4-490a-45fa-b2f5-230b70825565",
+                "cdn_url": "https: //mmg.whatsapp.net/v/t62.66612-24/555212005_1385927903535646_1431903643301264136_n.enc?ccb=11-4&oh=01_Q5Aa2gGQXKRcHEn-WQBs7HLDCuYraOsaZ10YOHRN1dUTvikPhg&oe=68FD6BCE&_nc_sid=5e03e0&mms3=true",
+                "encryption_metadata": {
+                    "encryption_key": "9iDwfQD1imEpI2xJmAisdFS4ekRNltdZOWxk51ZLWn0=",
+                    "hmac_key": "P1J1mvdpEuERfYN+T1JVHFdOjzp4oxq2hzk+KlwqJNk=",
+                    "iv": "oWX3sJKka2z8xq53YNMXlA==",
+                    "plaintext_hash": "dKhhKVXOYWVCISGk7FvL4MkUlUrkb3rKzv3uoK1qxn4=",
+                    "encrypted_hash": "jFnNcW0roz91bwG0oMmiTv5rK9aD+kZPkVBpZlqUpRE="
+                }
+            }
+        ],
+        "present_state": "21_Odisha",
+        "present_district": "1225884_ANUGUL",
+        "present_subdivision": "1225890_Athamallik",
+        "present_tehsil": "1227121_Athamallik",
+        "present_ri_circle": "1227414_Aeda",
+        "present_village": "others",
+        "present_terms": "Yes",
+        "village_not_in_list": "Hshshs",
+        "present_police_station": "Ysgshx",
+        "present_post_office": "Hshsbs",
+        "present_pin": "653278",
+        "present_permanent": "Yes",
+        "not_applicant": "No",
+        "relation_applicant": "",
+        "agriculture": "6164",
+        "purpose": "Ywhsbbs",
+        "salary_wage_etc": "646464",
+        "trade_business": "646464",
+        "other_sources": "2464",msg
+        "place": "Gsvsbs",
+        "toc": true,
+        "apply_to_office": "Hdbxbx",
+        "trigger": "upload",
+        "upload_type": "Document",
+        "Document_to_be_attached": "copy_of_ROR",
+        "Document": [
+            {
+                "file_name": "Taufik_Khan (2)-1.pdf",
+                "media_id": "74377a2c-ca4c-4268-8a61-410e48303cd8",
+                "cdn_url": "https://mmg.whatsapp.net/v/t62.66612-24/553375982_1539134600583949_93764271805641153_n.enc?ccb=11-4&oh=01_Q5Aa2gH6ALhoKJoukK8fxDSDzePqWPzc4AX89UCHh-zPlK6qCg&oe=68FD8BE1&_nc_sid=5e03e0&mms3=true",
+                "encryption_metadata": {
+                    "encryption_key": "qabcNVVZqiuzZFfn7Oq7SgqcN/A9WWuPVYa5isZAKiY=",
+                    "hmac_key": "4h/Mu3phV21pTJbANHmXyN/CwZfSuaQ9TH+A+lFIl8k=",
+                    "iv": "lZI8cizXsm0Bg2F1cOhjzA==",
+                    "plaintext_hash": "KdJCuWluH+jHRWCt9tkxLiv+dtOn28Sif2vir5eOPCw=",
+                    "encrypted_hash": "P0129Rc8SDgsguiDBRyKGQRZ/crMgcdEsWtoTjy/x5c="
+                }
+            }
+        ],
+        "copy_of_ROR": [
+            {
+                "file_name": "Taufik_Khan (2)-1.pdf",
+                "media_id": "74377a2c-ca4c-4268-8a61-410e48303cd8",
+                "cdn_url": "https://mmg.whatsapp.net/v/t62.66612-24/553375982_1539134600583949_93764271805641153_n.enc?ccb=11-4&oh=01_Q5Aa2gH6ALhoKJoukK8fxDSDzePqWPzc4AX89UCHh-zPlK6qCg&oe=68FD8BE1&_nc_sid=5e03e0&mms3=true",
+                "encryption_metadata": {
+                    "encryption_key": "qabcNVVZqiuzZFfn7Oq7SgqcN/A9WWuPVYa5isZAKiY=",
+                    "hmac_key": "4h/Mu3phV21pTJbANHmXyN/CwZfSuaQ9TH+A+lFIl8k=",
+                    "iv": "lZI8cizXsm0Bg2F1cOhjzA==",
+                    "plaintext_hash": "KdJCuWluH+jHRWCt9tkxLiv+dtOn28Sif2vir5eOPCw=",
+                    "encrypted_hash": "P0129Rc8SDgsguiDBRyKGQRZ/crMgcdEsWtoTjy/x5c="
+                }
+            }
+        ]
+    },
+    "flow_token": "0199843c-a9b0-82cb-b9b0-79ba9a2c1e46_9556258909_en"
+}

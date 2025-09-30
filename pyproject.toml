@@ -1,0 +1,11 @@
+[project]
+name = "registration-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[all]>=0.116.2",
+    "openai>=1.108.0",
+    "requests>=2.32.5",
+]

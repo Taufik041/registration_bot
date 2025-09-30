@@ -1,0 +1,41 @@
+{
+    "input ": {
+        "serviceId ": "908 ",
+        "appForm ": {
+            "locationName ": "1588130 ",
+            "salutation ": "1 ",
+            "candidatename ": "Jaajj ",
+            "gender ": "1 ",
+            "maritalstatus ": "2 ",
+            "age ": "55 ",
+            "aadharno ": "963741235648 ",
+            "fathername ": "Jsjssjjs ",
+            "mothername ": "Jaajaj ",
+            "mobileno ": "9637415324 ",
+            "presentdistrict ": "1225882_DEOGARH ",
+            "presenttehasil ": "1227129_Reamal ",
+            "presentvillage ": "others ",
+            "presentri ": "1229783_Tinkabira ",
+            "residingpresentaddyears ": "5 ",
+            "residingpresentaddmonths ": "5 ",
+            "permanentstate ": "21_Odisha ",
+            "sameaspresentadress ": "True ",
+            "permanentdistrict ": "1225882_DEOGARH ",
+            "permanenttehasil ": "1227129_Reamal ",
+            "permanentvillage ": "others ",
+            "permanentri ": "1229783_Tinkabira ",
+            "anypersionotherthancandidate ": "True ",
+            "purpose ": "JJJBH ",
+            "iagree ": "Y ",
+            "place ": "JJJBH ",
+            "candidatephoto ": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4RFmRXhpZgAATU0AKgAAAAgACQESAAMAAAABAAEAAAEyAAIAAAAUAAAIhgE7AAIAAAAOAAAImkdGAAMAAAABAAQAAEdJAAMAAAABAD8AAIKYAAIAAAAWAAAIqIdpAAQAAAABAAAIvpydAAEAAAAcAAARQuocAAcAAAgMAAAAegAAAAAc6gAAAAg "
+        },
+        "enclosures ": [
+            {
+                "entype ": "5022 ",
+                "endocumenttype ": "4217 ",
+                "enbase64 ": "data:application/pdf;base64, "
+            }
+        ]
+    }
+}
